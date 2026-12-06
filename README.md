@@ -2,15 +2,33 @@
 
 A Polish-language portfolio site for a fictional automotive detailing studio in Warsaw. It presents paint correction, ceramic coatings, paint protection film, interior care and full detailing. The photography and contact details are marked as examples where relevant. The contact form validates locally and never transmits data.
 
+## Tech stack
+
+<p>
+  <img src="https://api.iconify.design/logos/astro-icon.svg" alt="" height="22" align="middle" />&nbsp;<strong>Astro 7</strong> (Astro Assets, Astro Check)&emsp;
+  <img src="https://api.iconify.design/logos/typescript-icon.svg" alt="" height="22" align="middle" />&nbsp;<strong>TypeScript 6</strong>&emsp;
+  <img src="https://api.iconify.design/logos/tailwindcss-icon.svg" alt="" height="22" align="middle" />&nbsp;<strong>Tailwind CSS 4</strong>
+</p>
+<p>
+  <img src="https://api.iconify.design/simple-icons/gsap.svg?color=%2388ce02" alt="" height="22" align="middle" />&nbsp;<strong>GSAP 3 + ScrollTrigger</strong>&emsp;
+  <img src="https://lenis.darkroom.engineering/favicon-32x32.png" alt="" height="22" align="middle" />&nbsp;<strong>Lenis 1</strong>&emsp;
+  <img src="https://api.iconify.design/simple-icons/sharp.svg?color=%2399cc00" alt="" height="22" align="middle" />&nbsp;<strong>Sharp</strong>&emsp;
+  <img src="https://api.iconify.design/simple-icons/lucide.svg?color=%23f56565" alt="" height="22" align="middle" />&nbsp;<strong>Lucide</strong>
+</p>
+<p>
+  <img src="https://api.iconify.design/logos/playwright.svg" alt="" height="22" align="middle" />&nbsp;<strong>Playwright</strong>&emsp;
+  <img src="https://api.iconify.design/lucide/accessibility.svg?color=%236f91c5" alt="" height="22" align="middle" />&nbsp;<strong>axe-core</strong>&emsp;
+  <img src="https://api.iconify.design/logos/eslint.svg" alt="" height="22" align="middle" />&nbsp;<strong>ESLint</strong>&emsp;
+  <img src="https://api.iconify.design/logos/prettier.svg" alt="" height="22" align="middle" />&nbsp;<strong>Prettier</strong>
+</p>
+
+## Preview
+
 ![Desktop preview of OBSIDIAN Detailing Studio](output/playwright/obsidian-desktop.png)
 
 [Full desktop page](output/playwright/obsidian-page.webp) · [Mobile preview](output/playwright/obsidian-mobile.png) · [Full mobile page](output/playwright/obsidian-mobile-page.webp)
 
-## Stack and structure
-
-- Astro statically generates the landing page and the responsive images. Tailwind CSS 4 provides the component utilities and design tokens, alongside the original layout and motion rules.
-- TypeScript powers the menu, service previews, gallery, comparison slider and demo form. GSAP, ScrollTrigger and Lenis load separately from the interaction script. Astro renders the HTML and Lucide SVGs at build time.
-- Playwright and axe-core cover interactions and accessibility. Astro Check, ESLint and Prettier verify the source.
+## Project structure
 
 | Directory         | Responsibility                                                       |
 | ----------------- | -------------------------------------------------------------------- |
