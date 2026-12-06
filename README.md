@@ -24,6 +24,8 @@ A Polish-language portfolio site for a fictional automotive detailing studio in 
 
 ## Preview
 
+[Live site](https://obsidian-studio-detailingu.vercel.app/)
+
 ![Desktop preview of OBSIDIAN Detailing Studio](output/playwright/obsidian-desktop.png)
 
 [Full desktop page](output/playwright/obsidian-page.webp) · [Mobile preview](output/playwright/obsidian-mobile.png) · [Full mobile page](output/playwright/obsidian-mobile-page.webp)
