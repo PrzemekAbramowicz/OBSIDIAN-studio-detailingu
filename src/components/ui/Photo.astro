@@ -1,0 +1,28 @@
+---
+import { getPhoto, getPhotoSrcSet, type PhotoName } from '../../data/photos';
+
+interface Props {
+  photo: PhotoName;
+  alt: string;
+  sizes: string;
+  widths?: number[];
+  priority?: boolean;
+  parallax?: boolean;
+}
+
+const { photo, alt, sizes, widths = [480, 960, 1672], priority = false, parallax } = Astro.props;
+const [image, srcset] = await Promise.all([getPhoto(photo, 960), getPhotoSrcSet(photo, widths)]);
+---
+
+<img
+  src={image.src}
+  {srcset}
+  {sizes}
+  width="1672"
+  height="941"
+  {alt}
+  loading={priority ? undefined : 'lazy'}
+  decoding={priority ? undefined : 'async'}
+  fetchpriority={priority ? 'high' : undefined}
+  data-parallax={parallax ? '' : undefined}
+/>

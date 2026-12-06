@@ -1,0 +1,29 @@
+---
+import Brand from './ui/Brand.astro';
+import Button from './ui/Button.astro';
+import Icon from './ui/Icon.astro';
+import NavigationLinks from './ui/NavigationLinks.astro';
+---
+
+<header class="site-header fixed" data-header>
+  <div class="shell site-header__row grid items-center">
+    <Brand />
+    <nav class="site-nav" id="menu" aria-label="Nawigacja główna">
+      <NavigationLinks />
+    </nav>
+    <Button variant="header" href="#kontakt">
+      Umów wizytę
+    </Button>
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Otwórz menu"
+      aria-controls="menu"
+      aria-expanded="false"
+      hidden
+    >
+      <Icon name="menu" class="menu-toggle__open" />
+      <Icon name="x" class="menu-toggle__close" />
+    </button>
+  </div>
+</header>

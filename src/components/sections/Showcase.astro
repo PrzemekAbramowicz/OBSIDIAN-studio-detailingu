@@ -1,0 +1,20 @@
+---
+import Button from '../ui/Button.astro';
+import Photo from '../ui/Photo.astro';
+---
+
+<section class="showcase" aria-labelledby="showcase-title">
+  <div class="showcase__media">
+    <Photo photo="tyl" alt="" sizes="100vw" widths={[480, 960, 1672, 2560]} />
+  </div>
+  <div class="shell showcase__content">
+    <h2 class="display" id="showcase-title" data-reveal>
+      Twój samochód
+      <br />
+      zasługuje na więcej<span class="accent">.</span>
+    </h2>
+    <Button variant="primary" href="#kontakt">
+      Umów konsultację
+    </Button>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+---
+import SectionLabel from '../ui/SectionLabel.astro';
+import Icon from '../ui/Icon.astro';
+import ContactForm from '../ContactForm.astro';
+---
+
+<section class="section contact" id="kontakt" aria-labelledby="contact-title">
+  <div class="shell contact__grid">
+    <div>
+      <SectionLabel number="07">KONTAKT</SectionLabel>
+      <h2 class="display" id="contact-title" data-reveal>
+        Porozmawiajmy
+        <br />o Twoim aucie<span class="accent">.</span>
+      </h2>
+      <p>Opisz swój samochód i efekt, na którym Ci zależy.</p>
+      <dl class="contact__info">
+        <dt>
+          <Icon name="map-pin" /> Miasto
+        </dt>
+        <dd>Warszawa</dd>
+        <dt>
+          <Icon name="mail" /> E-mail (przykładowy)
+        </dt>
+        <dd>kontakt@obsidian.example</dd>
+        <dt>
+          <Icon name="phone" /> Telefon (przykładowy)
+        </dt>
+        <dd>+48 000 000 000</dd>
+      </dl>
+    </div>
+    <ContactForm />
+  </div>
+</section>

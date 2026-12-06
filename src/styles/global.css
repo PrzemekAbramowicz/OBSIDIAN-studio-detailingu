@@ -1,0 +1,19 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@import './base.css';
+@import './layout.css';
+@import './sections.css';
+@import './components.css';
+
+@source '../components';
+@source '../layouts';
+@source '../pages';
+
+@theme inline {
+  --color-studio-bg: var(--bg);
+  --color-studio-raised: var(--raised);
+  --color-studio-text: var(--text);
+  --color-studio-muted: var(--muted);
+  --color-studio-accent: var(--accent);
+}

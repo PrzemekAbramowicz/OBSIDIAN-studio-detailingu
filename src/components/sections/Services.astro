@@ -1,0 +1,40 @@
+---
+import SectionLabel from '../ui/SectionLabel.astro';
+import { services } from '../../data/services';
+import Icon from '../ui/Icon.astro';
+import Photo from '../ui/Photo.astro';
+---
+
+<section class="section section--raised services" id="uslugi" aria-labelledby="services-title">
+  <div class="shell">
+    <SectionLabel number="02">USŁUGI</SectionLabel>
+    <div class="section-heading">
+      <h2 class="display" id="services-title" data-reveal>
+        Ochrona zaczyna
+        <br />
+        się od detalu<span class="accent">.</span>
+      </h2>
+      <p>Dobierz zabieg do kondycji auta i do tego, jak z niego korzystasz.</p>
+    </div>
+    <div class="services__body">
+      {services.map(({ id, number, title, description, photo, alt }, index) => (
+        <details class="service" name="uslugi" open={index === 0}>
+          <summary>
+            <span class="service__number">{number}</span>
+            <span class="service__title">{title}</span>
+            <Icon name="plus" />
+          </summary>
+          <div class="service__content">
+            <p>{description}</p>
+            <a class="text-link" href="#kontakt" data-service={id}>
+              Zapytaj o usługę <Icon name="arrow-up-right" />
+            </a>
+            <div class="service__photo media-frame">
+              <Photo {photo} {alt} sizes="(max-width: 800px) 90vw, 45vw" />
+            </div>
+          </div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

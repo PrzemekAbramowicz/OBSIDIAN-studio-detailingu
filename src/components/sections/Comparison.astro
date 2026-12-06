@@ -1,0 +1,51 @@
+---
+import SectionLabel from '../ui/SectionLabel.astro';
+import Icon from '../ui/Icon.astro';
+import Photo from '../ui/Photo.astro';
+---
+
+<section class="section section--raised comparison" aria-labelledby="comparison-title">
+  <div class="shell comparison__grid">
+    <div class="comparison__copy">
+      <SectionLabel number="04">PRZED I PO</SectionLabel>
+      <h2 class="display" id="comparison-title" data-reveal>
+        Różnica jest
+        <br />w lakierze<span class="accent">.</span>
+      </h2>
+      <p>
+        Przesuń uchwyt, aby porównać widoczne w świetle inspekcyjnym mikrorysy z gładką powierzchnią po
+        korekcie.
+      </p>
+      <p class="comparison__note">Porównanie demonstracyjne.</p>
+    </div>
+    <div class="comparison__frame" data-comparison>
+      <Photo
+        photo="po"
+        alt="Maska i reflektor po demonstracyjnej korekcie lakieru"
+        sizes="(max-width: 800px) 92vw, 62vw"
+      />
+      <div class="comparison__before">
+        <Photo
+          photo="przed"
+          alt="Ta sama maska z widocznymi mikrorysami"
+          sizes="(max-width: 800px) 92vw, 62vw"
+        />
+      </div>
+      <span class="comparison__tag comparison__tag--before">Przed</span>
+      <span class="comparison__tag comparison__tag--after">Po</span>
+      <div class="comparison__handle" aria-hidden="true">
+        <span>
+          <Icon name="move-horizontal" />
+        </span>
+      </div>
+      <input
+        type="range"
+        min="0"
+        max="100"
+        value="50"
+        aria-label="Procent obrazu przed korektą"
+        hidden
+      />
+    </div>
+  </div>
+</section>

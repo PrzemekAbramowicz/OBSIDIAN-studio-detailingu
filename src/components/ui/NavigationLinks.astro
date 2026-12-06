@@ -1,0 +1,11 @@
+---
+import { navigation } from '../../data/site';
+---
+
+<ul>
+  {navigation.map(({ href, label }) => (
+    <li>
+      <a {href}>{label}</a>
+    </li>
+  ))}
+</ul>

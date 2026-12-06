@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+/ASSETS.md
+test-results/
+playwright-report/
+output/playwright/*
+!output/playwright/obsidian-desktop.png
+!output/playwright/obsidian-mobile.png
+!output/playwright/obsidian-page.webp
+!output/playwright/obsidian-mobile-page.webp
+.DS_Store

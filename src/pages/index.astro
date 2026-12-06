@@ -1,0 +1,36 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import Lightbox from '../components/Lightbox.astro';
+import Hero from '../components/sections/Hero.astro';
+import Studio from '../components/sections/Studio.astro';
+import Services from '../components/sections/Services.astro';
+import Gallery from '../components/sections/Gallery.astro';
+import Comparison from '../components/sections/Comparison.astro';
+import Process from '../components/sections/Process.astro';
+import Faq from '../components/sections/Faq.astro';
+import Showcase from '../components/sections/Showcase.astro';
+import Contact from '../components/sections/Contact.astro';
+---
+
+<SiteLayout>
+  <SiteHeader />
+  <main id="tresc" tabindex="-1">
+    <Hero />
+    <Studio />
+    <Services />
+    <Gallery />
+    <Comparison />
+    <Process />
+    <Faq />
+    <Showcase />
+    <Contact />
+  </main>
+  <SiteFooter />
+  <Lightbox />
+</SiteLayout>
+
+<script>
+  import '../scripts/main';
+</script>

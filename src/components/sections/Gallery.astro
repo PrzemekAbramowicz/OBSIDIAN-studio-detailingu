@@ -1,0 +1,38 @@
+---
+import SectionLabel from '../ui/SectionLabel.astro';
+import { gallery } from '../../data/gallery';
+import { getPhoto } from '../../data/photos';
+import Icon from '../ui/Icon.astro';
+import Photo from '../ui/Photo.astro';
+const galleryItems = await Promise.all(
+  gallery.map(async (item) => ({ ...item, url: (await getPhoto(item.photo, 1672)).src })),
+);
+---
+
+<section class="section gallery" id="realizacje" aria-labelledby="gallery-title">
+  <div class="shell">
+    <SectionLabel number="03">REALIZACJE</SectionLabel>
+    <div class="section-heading">
+      <h2 class="display" id="gallery-title" data-reveal>
+        Efekt z bliska<span class="accent">.</span>
+      </h2>
+      <p>Przykładowe materiały demonstracyjne prezentujące zakres usług studia.</p>
+    </div>
+    <div class="gallery__grid">
+      {galleryItems.map(({ photo, alt, label, title, subtitle, sizes, url }) => (
+        <figure class="gallery__item">
+          <a class="gallery__link media-frame" href={url} data-gallery aria-label={label}>
+            <Photo {photo} {alt} {sizes} />
+            <span class="gallery__action">
+              <Icon name="expand" />
+            </span>
+          </a>
+          <figcaption>
+            <span>{title}</span>
+            <span>{subtitle}</span>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>

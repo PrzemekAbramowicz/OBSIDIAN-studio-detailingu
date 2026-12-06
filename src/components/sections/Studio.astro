@@ -1,0 +1,42 @@
+---
+import SectionLabel from '../ui/SectionLabel.astro';
+import Icon from '../ui/Icon.astro';
+import Photo from '../ui/Photo.astro';
+---
+
+<section class="section studio" id="studio" aria-labelledby="studio-title">
+  <div class="shell studio__grid">
+    <div>
+      <SectionLabel number="01">O STUDIU</SectionLabel>
+      <h2 class="display" id="studio-title" data-reveal>
+        Precyzja
+        <br />
+        ma znaczenie<span class="accent">.</span>
+      </h2>
+      <div class="studio__text">
+        <p>
+          Każdy samochód zaczynamy od oględzin. Sprawdzamy stan lakieru i wnętrza, rozmawiamy o sposobie
+          użytkowania i dobieramy zakres prac do tego, czego auto rzeczywiście potrzebuje.
+        </p>
+        <p>
+          Pracujemy z materiałami dopasowanymi do powierzchni, a efekt sprawdzamy w świetle inspekcyjnym.
+          Tak widać różnicę w miejscach, które łatwo przeoczyć.
+        </p>
+        <a class="text-link" href="#uslugi">
+          Poznaj nasze usługi
+          <Icon name="arrow-down" />
+        </a>
+      </div>
+    </div>
+    <figure class="studio__photo">
+      <div class="media-frame">
+        <Photo
+          photo="studio"
+          alt="Detailer poleruje drzwi czarnego Porsche w studiu"
+          sizes="(max-width: 800px) 92vw, 55vw"
+          parallax
+        />
+      </div>
+    </figure>
+  </div>
+</section>

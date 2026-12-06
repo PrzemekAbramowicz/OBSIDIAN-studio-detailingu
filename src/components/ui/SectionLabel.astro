@@ -1,0 +1,12 @@
+---
+interface Props {
+  number: string;
+}
+
+const { number } = Astro.props;
+---
+
+<p class="eyebrow">
+  <span class="index">{number}</span>
+  <slot />
+</p>

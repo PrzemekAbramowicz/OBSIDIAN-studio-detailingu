@@ -1,0 +1,34 @@
+---
+import Icon from './ui/Icon.astro';
+import Brand from './ui/Brand.astro';
+import NavigationLinks from './ui/NavigationLinks.astro';
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__main">
+      <div>
+        <Brand />
+        <p>
+          Fikcyjne studio detailingu samochodowego.
+          <br />
+          Projekt demonstracyjny do portfolio.
+        </p>
+      </div>
+      <nav aria-label="Nawigacja w stopce">
+        <NavigationLinks />
+      </nav>
+      <a class="footer__top" href="#top">
+        Wróć na górę <Icon name="arrow-up" />
+      </a>
+    </div>
+    <p class="footer__end">
+      ©{' '}
+      <time data-year datetime={String(year)}>
+        {year}
+      </time>{' '}
+      OBSIDIAN Detailing Studio
+    </p>
+  </div>
+</footer>

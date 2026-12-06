@@ -1,0 +1,33 @@
+---
+import Icon from './ui/Icon.astro';
+---
+
+<dialog class="lightbox" aria-labelledby="lightbox-title" data-lightbox data-lenis-prevent>
+  <h2 class="sr-only" id="lightbox-title">
+    Powiększenie realizacji
+  </h2>
+  <button
+    class="lightbox__close lightbox__button"
+    type="button"
+    aria-label="Zamknij galerię"
+    data-close
+    autofocus
+  >
+    <Icon name="x" />
+  </button>
+  <button
+    class="lightbox__prev lightbox__button"
+    type="button"
+    aria-label="Poprzednie zdjęcie"
+    data-prev
+  >
+    <Icon name="chevron-left" />
+  </button>
+  <figure class="lightbox__figure">
+    <img width="1672" height="941" alt="" />
+    <figcaption aria-live="polite"></figcaption>
+  </figure>
+  <button class="lightbox__next lightbox__button" type="button" aria-label="Następne zdjęcie" data-next>
+    <Icon name="chevron-right" />
+  </button>
+</dialog>

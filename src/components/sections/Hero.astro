@@ -1,0 +1,57 @@
+---
+import Icon from '../ui/Icon.astro';
+import Button from '../ui/Button.astro';
+import Photo from '../ui/Photo.astro';
+import { getPhotoSrcSet } from '../../data/photos';
+const mobile = await getPhotoSrcSet('hero-mobile', [640, 960]);
+---
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__media">
+    <picture>
+      <source
+        media="(max-width: 540px)"
+        srcset={mobile}
+        sizes="(max-height: 760px) 490px, 560px"
+        width="960"
+        height="843"
+      />
+      <Photo
+        photo="hero"
+        alt=""
+        sizes="(max-width: 700px) 960px, 100vw"
+        widths={[480, 960, 1672, 2560]}
+        priority
+      />
+    </picture>
+  </div>
+  <div class="shell hero__layout">
+    <div class="hero__copy">
+      <p class="eyebrow hero__eyebrow" data-intro>
+        <span></span> DETAILING SAMOCHODOWY <span class="hero__separator">/</span> WARSZAWA
+      </p>
+      <h1 id="hero-title" data-intro>
+        Perfekcja<span class="accent">.</span>
+        <br />W każdym
+        <br class="hero__break" /> detalu<span class="accent">.</span>
+      </h1>
+      <p class="hero__description" data-intro>
+        Korekta lakieru, ceramika i folie PPF. Precyzyjna pielęgnacja samochodów, którymi lubisz jeździć.
+      </p>
+      <div class="hero__actions" data-intro>
+        <Button variant="primary" href="#kontakt">
+          Umów wizytę
+        </Button>
+        <Button variant="outline" href="#realizacje">
+          Zobacz realizacje
+        </Button>
+      </div>
+    </div>
+    <div class="hero__bottom">
+      <a href="#studio" class="scroll-link">
+        <Icon name="arrow-down" />
+        <span>Przewiń w dół</span>
+      </a>
+    </div>
+  </div>
+</section>

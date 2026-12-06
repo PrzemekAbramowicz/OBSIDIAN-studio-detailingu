@@ -1,0 +1,46 @@
+---
+import arrowDown from '../../assets/icons/arrow-down.svg?raw';
+import arrowUp from '../../assets/icons/arrow-up.svg?raw';
+import arrowUpRight from '../../assets/icons/arrow-up-right.svg?raw';
+import chevronLeft from '../../assets/icons/chevron-left.svg?raw';
+import chevronRight from '../../assets/icons/chevron-right.svg?raw';
+import expand from '../../assets/icons/expand.svg?raw';
+import keyRound from '../../assets/icons/key-round.svg?raw';
+import mail from '../../assets/icons/mail.svg?raw';
+import mapPin from '../../assets/icons/map-pin.svg?raw';
+import menu from '../../assets/icons/menu.svg?raw';
+import messagesSquare from '../../assets/icons/messages-square.svg?raw';
+import moveHorizontal from '../../assets/icons/move-horizontal.svg?raw';
+import phone from '../../assets/icons/phone.svg?raw';
+import plus from '../../assets/icons/plus.svg?raw';
+import shieldCheck from '../../assets/icons/shield-check.svg?raw';
+import sparkles from '../../assets/icons/sparkles.svg?raw';
+import x from '../../assets/icons/x.svg?raw';
+
+const icons = {
+  'arrow-down': arrowDown,
+  'arrow-up': arrowUp,
+  'arrow-up-right': arrowUpRight,
+  'chevron-left': chevronLeft,
+  'chevron-right': chevronRight,
+  expand,
+  'key-round': keyRound,
+  mail,
+  'map-pin': mapPin,
+  menu,
+  'messages-square': messagesSquare,
+  'move-horizontal': moveHorizontal,
+  phone,
+  plus,
+  'shield-check': shieldCheck,
+  sparkles,
+  x,
+};
+interface Props {
+  name: keyof typeof icons;
+  class?: string;
+}
+const { name, class: className } = Astro.props;
+---
+
+<span class:list={['icon', className]} aria-hidden="true" set:html={icons[name]} />

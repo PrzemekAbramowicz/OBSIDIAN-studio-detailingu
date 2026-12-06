@@ -1,0 +1,31 @@
+---
+import SectionLabel from '../ui/SectionLabel.astro';
+import { processSteps } from '../../data/process';
+import Icon from '../ui/Icon.astro';
+---
+
+<section class="section process" id="proces" aria-labelledby="process-title">
+  <div class="shell">
+    <SectionLabel number="05">PROCES</SectionLabel>
+    <div class="section-heading">
+      <h2 class="display" id="process-title" data-reveal>
+        Od rozmowy
+        <br />
+        do odbioru<span class="accent">.</span>
+      </h2>
+      <p>Cztery etapy. Od początku wiesz, co zrobimy z Twoim autem.</p>
+    </div>
+    <ol class="process__grid">
+      {processSteps.map(({ number, icon, title, description }) => (
+        <li>
+          <div class="process__meta">
+            <span>{number}</span>
+            <Icon name={icon} />
+          </div>
+          <h3>{title}</h3>
+          <p>{description}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
